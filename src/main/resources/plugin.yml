@@ -1,0 +1,7 @@
+name: HoeWeapon
+version: 1.0.0
+main: cn.dsmcc.hoeweapon.HoeWeapon
+api-version: 1.16
+author: DaZiDian
+description: 基于锄头的武器系统实现
+
